@@ -15,6 +15,7 @@ Source 2 : [Annual water yield for selected drainage regions and Southern Canada
 
 Task Items:
 1. Visualizations from Source 1 can be derived to look like [this](https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/water-availability.html)
+![Water Desalination needs of Canada](https://github.com/aksinghdce/Water-Desalination/blob/master/Capture3.PNG)
 2. More visualizations can be obtained from Source 2 data. Here is a screenshot from OpenRefine with data loaded from Source 2
 ![Source 2 Data](https://github.com/aksinghdce/Water-Desalination/blob/master/Capture2.PNG)
 
